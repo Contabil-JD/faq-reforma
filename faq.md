@@ -273,7 +273,7 @@ Em janeiro de 2027 a CBS se paga por guia, gerada na apuração assistida; o spl
 4. Recolhimento pelo adquirente (RAD): o cliente paga o imposto da nota direto ao Fisco (seção 7).
 5. Pagamento por responsável tributário.
 
-&#91;embedded content: três caminhos para quitar o imposto da nota\]
+*Diagram: Quem quitar o imposto da nota libera o crédito do comprador (três caminhos para quitar o imposto da nota)*
 
 Qualquer dos três caminhos quita o débito daquela nota; é isso que libera o crédito do comprador. Em janeiro de 2027 só os dois primeiros estarão disponíveis.
 
