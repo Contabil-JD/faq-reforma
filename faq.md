@@ -50,7 +50,7 @@ Todos os documentos fiscais eletrônicos ganham os grupos de IBS e CBS; para o r
 | --- | --- |
 | NF-e, NFC-e, CT-e, CT-e OS, MDF-e, NF3e, GTV-e, DC-e, BP-e (exceto semiurbano/metropolitano/aéreo) | 03/08/2026 |
 | NFS-e de serviços da LC 116 sujeitos ao ISS (regra geral), NFCom | 01/10/2026 |
-| ~~NFS-e de locação, condomínio, bens imateriais, plataformas e serviços fora da LC 116;~~ NF-e de quem não é contribuinte do ICMS~~; NFAg, NFGas~~ | 01/12/2026 |
+| ~~NFS-e de locação, condomínio, bens imateriais, plataformas e serviços fora da LC 116;~~ NF-e de quem não é contribuinte do ICMS~~⁠; NFAg, NFGas~~ | 01/12/2026 |
 | Duimp e NF-e de importação; NF-e de produtos monofásicos | 01/01/2027 |
 | ~~**Todos os documentos, para optantes do Simples Nacional**~~ | ~~**01/01/2027**~~ |
 
