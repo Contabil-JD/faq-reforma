@@ -300,6 +300,12 @@ Em janeiro de 2027 a CBS se paga por guia, gerada na apuração assistida; o spl
 
 *Diagram: Quem quitar o imposto da nota libera o crédito do comprador (três caminhos para quitar o imposto da nota)*
 
+Nota emitida · IBS/CBS destacados\
+Fornecedor paga a guia · ou compensa com seus créditos · até o último dia útil de M+1\
+Comprador recolhe (RAD) · guia vinculada à nota · paga o líquido ao fornecedor\
+Split payment · banco retém no pagamento · 2º sem./2027, facultativo, B2B\
+Débito da nota quitado · crédito do comprador liberado
+
 Qualquer dos três caminhos quita o débito daquela nota; é isso que libera o crédito do comprador. Em janeiro de 2027 só os dois primeiros estarão disponíveis.
 
 **Como pago em 2027?** Pela guia emitida a partir da apuração assistida, ~~até o último dia útil do mês seguinte~~. Em atraso: multa de 0,33% ao dia, limitada a 20%, mais Selic (art. 27). O pagamento a maior, até o valor já quitado por split ou RAD, é devolvido em até 3 dias úteis.
